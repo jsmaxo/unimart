@@ -1,0 +1,13 @@
+package com.example.unimart;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class UnimartApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
